@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FitZone | Personal Fitness Trainer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-950 text-white font-sans">
+
+  <header class="fixed w-full top-0 left-0 bg-gray-950/90 backdrop-blur-md shadow-md z-50">
+    <div class="container mx-auto flex justify-between items-center py-4 px-6">
+      <h1 class="text-2xl md:text-3xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-green-400 to-emerald-500">
+        FitZone
+      </h1>
+      <nav>
+        <ul class="flex space-x-6 text-sm md:text-base font-medium">
+          <li><a href="#home" class="hover:text-green-400 transition">Home</a></li>
+          <li><a href="#programs" class="hover:text-green-400 transition">Programs</a></li>
+          <li><a href="#about" class="hover:text-green-400 transition">About</a></li>
+          <li><a href="#contact" class="hover:text-green-400 transition">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section id="home" class="h-screen flex items-center justify-center bg-cover bg-center relative" 
+    style="background-image: url('https://images.unsplash.com/photo-1599058917212-d750089bc07b?auto=format&fit=crop&w=1500&q=80');">
+    <div class="absolute inset-0 bg-black/70"></div>
+    <div class="relative z-10 text-center px-6">
+      <h2 class="text-4xl md:text-6xl font-extrabold leading-tight mb-4">
+        Transform <span class="text-green-400">Your Body</span><br> Elevate Your Lifestyle
+      </h2>
+      <p class="text-gray-300 text-lg md:text-xl max-w-2xl mx-auto mb-8">
+        Personalized fitness programs, expert coaching, and proven results tailored just for you.
+      </p>
+      <a href="#programs" class="bg-gradient-to-r from-green-400 to-emerald-500 text-white px-8 py-3 rounded-lg font-semibold shadow-lg hover:scale-105 transition">
+        Get Started
+      </a>
+    </div>
+  </section>
+
+  <section id="programs" class="py-20 bg-gray-900">
+    <div class="container mx-auto text-center px-6">
+      <h2 class="text-3xl md:text-4xl font-bold mb-14">Our Programs</h2>
+      <div class="grid gap-8 md:grid-cols-3">
+        <div class="bg-gray-800 p-8 rounded-xl shadow-lg hover:scale-105 hover:shadow-green-400/30 transition">
+          <h3 class="text-xl font-semibold mb-4">💪 Strength Training</h3>
+          <p class="text-gray-400 mb-6">Build muscle and power with scientifically designed workouts.</p>
+          <a href="#" class="text-green-400 font-semibold hover:underline">Learn More →</a>
+        </div>
+        <div class="bg-gray-800 p-8 rounded-xl shadow-lg hover:scale-105 hover:shadow-green-400/30 transition">
+          <h3 class="text-xl font-semibold mb-4">🔥 Fat Loss & Shredding</h3>
+          <p class="text-gray-400 mb-6">Achieve your dream physique with personalized fat-loss plans.</p>
+          <a href="#" class="text-green-400 font-semibold hover:underline">Learn More →</a>
+        </div>
+        <div class="bg-gray-800 p-8 rounded-xl shadow-lg hover:scale-105 hover:shadow-green-400/30 transition">
+          <h3 class="text-xl font-semibold mb-4">🏃 Cardio & Endurance</h3>
+          <p class="text-gray-400 mb-6">Boost stamina and endurance with high-energy cardio sessions.</p>
+          <a href="#" class="text-green-400 font-semibold hover:underline">Learn More →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="py-20 bg-gray-950">
+    <div class="container mx-auto grid md:grid-cols-2 gap-12 items-center px-6">
+      <img src="https://images.unsplash.com/photo-1558611848-73f7eb4001a1?auto=format&fit=crop&w=1000&q=80" 
+        alt="Trainer" class="rounded-2xl shadow-lg hover:scale-105 transition">
+      <div>
+        <h2 class="text-3xl md:text-4xl font-bold mb-6">Meet Your Trainer</h2>
+        <p class="text-gray-400 mb-6 leading-relaxed">
+          With over <span class="text-green-400 font-semibold">10 years of experience</span> in personal training, I’ve helped hundreds transform their health and fitness. 
+          My approach blends science, discipline, and motivation to bring out your best version.
+        </p>
+        <a href="#contact" class="bg-gradient-to-r from-green-400 to-emerald-500 text-white px-6 py-3 rounded-lg font-semibold shadow-lg hover:scale-105 transition">
+          Join Now
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="py-20 bg-gray-900">
+    <div class="container mx-auto text-center px-6">
+      <h2 class="text-3xl md:text-4xl font-bold mb-6">Get In Touch</h2>
+      <p class="text-gray-400 mb-10">Start your fitness journey today! Fill out the form below and let’s connect.</p>
+      <form class="max-w-2xl mx-auto bg-gray-800 p-10 rounded-xl shadow-lg space-y-5">
+        <input type="text" placeholder="Your Name" class="w-full px-4 py-3 rounded-lg bg-gray-900 border border-gray-700 text-white focus:outline-none focus:border-green-400">
+        <input type="email" placeholder="Your Email" class="w-full px-4 py-3 rounded-lg bg-gray-900 border border-gray-700 text-white focus:outline-none focus:border-green-400">
+        <textarea placeholder="Your Message" rows="4" class="w-full px-4 py-3 rounded-lg bg-gray-900 border border-gray-700 text-white focus:outline-none focus:border-green-400"></textarea>
+        <button class="w-full bg-gradient-to-r from-green-400 to-emerald-500 text-white font-semibold py-3 rounded-lg shadow-lg hover:scale-105 transition">
+          Send Message
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="bg-gray-950 py-6 text-center text-gray-500 text-sm">
+    <p>© 2025 FitZone. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
